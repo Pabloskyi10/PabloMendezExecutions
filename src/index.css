@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-brand-blue: #0055ff;
+  --color-brand-creme: #f4f3e8;
+  --color-brand-black: #13140e;
+  --color-brand-grey: #595a51;
+  --color-brand-red: #f1664d;
+}
+
+@layer base {
+  :root {
+    --size: 1600;
+    --color-white: #fff;
+    --color-creme: #f4f3e8;
+    --color-grey: #595a51;
+    --color-grey-2: #404040;
+    --color-black: #13140e;
+    --color-black-2: #181813;
+    --color-black-3: #171717;
+    --color-black-4: #181815;
+    --color-blue: #0055ff;
+    --color-blue-2: #0044cc;
+    --color-red: #f1664d;
+    --color-green: #00d399;
+    --color-purple: #c084fc;
+    --ease-in-out-quart: cubic-bezier(.77, 0, .175, 1);
+    --ease-in-out-cubic: cubic-bezier(.645, .045, .355, 1);
+    --ease-in-out-quad: cubic-bezier(.455, .03, .515, .955);
+    --ease-out-quart: cubic-bezier(.165, .84, .44, 1);
+    --ease-out-cubic: cubic-bezier(.215, .61, .355, 1);
+    --ease-out-quad: cubic-bezier(.25, .46, .45, .94);
+    --ease-none: cubic-bezier(.25, .25, .75, .75);
+    --font-s: calc((100vw / var(--size)) * 13);
+    --font-f-primary: "Inter", sans-serif;
+  }
+
+  html {
+    font-size: var(--font-s);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior: none;
+    scroll-behavior: smooth;
+    background: var(--color-black);
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-black);
+    color: var(--color-creme);
+    font-family: var(--font-f-primary);
+    text-wrap: balance;
+    text-rendering: optimizeSpeed;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+    box-sizing: border-box;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+
+.technical-grid {
+  background-image: 
+    linear-gradient(to right, rgba(0, 85, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 85, 255, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.glow-blue {
+  text-shadow: 0 0 10px rgba(0, 85, 255, 0.4);
+}
+
+.border-technical {
+  border: 1px solid rgba(0, 85, 255, 0.2);
+}
+
+.bg-glass {
+  background: rgba(24, 24, 21, 0.7);
+  backdrop-filter: blur(10px);
+}
